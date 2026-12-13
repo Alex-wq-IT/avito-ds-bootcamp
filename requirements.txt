@@ -1,0 +1,13 @@
+# Обучение, валидация и упаковка
+numpy
+pandas
+scikit-learn
+lightgbm==4.7.0
+
+# BGE-M3 и гибридный эксперимент
+torch
+transformers
+
+# Ноутбук анализа
+matplotlib
+ipykernel
