@@ -1,0 +1,26 @@
+# Python и Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Настройки редактора и локальные переменные
+.DS_Store
+.vscode/
+.env
+.env.*
+
+# Данные конкурса, логи и кэш эмбеддингов
+/data/*.csv
+/data/*.csv.gz
+/data/*.sqlite3
+/data/*.sqlite3-*
+/data/*.log
+
+# Воспроизводимые артефакты обучения
+/best_model/artifacts/model.txt
+/best_model/artifacts/submission.csv
+/best_model/run-*/
+/alternatives/lambdamart/submission.csv
